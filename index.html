@@ -4,51 +4,149 @@
 <meta charset="UTF-8">
 <title>Muhammad Tahir Riaz — AI & Telecom Portfolio</title>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Muhammad Tahir Riaz — AI/ML & Agentic Systems engineer with 17+ years in Telecom (RAN, Core, 5G). Portfolio of Agentic AI, Machine Learning, and Data Science projects.">
 <style>
-  body { font-family: -apple-system, Segoe UI, sans-serif; max-width: 780px; margin: 60px auto; padding: 0 20px; color: #222; line-height: 1.6; }
-  h1 { color: #1F4E79; margin-bottom: 4px; }
-  .tag { color: #666; font-size: 18px; margin-bottom: 30px; }
-  .project { border-left: 4px solid #C00000; padding: 12px 18px; margin: 20px 0; background: #f8f8f8; }
-  .project h3 { margin: 0 0 6px 0; color: #1F4E79; }
-  a { color: #C00000; text-decoration: none; font-weight: 600; }
-  a:hover { text-decoration: underline; }
-  .stack { font-size: 14px; color: #555; }
+  :root {
+    --blue: #1F4E79;
+    --red: #C00000;
+    --ink: #1c1c1e;
+    --muted: #6b7280;
+    --line: #e6e8eb;
+    --bg: #ffffff;
+    --card: #f8f9fb;
+  }
+  * { box-sizing: border-box; }
+  body {
+    font-family: -apple-system, "Segoe UI", Roboto, sans-serif;
+    color: var(--ink); background: var(--bg);
+    margin: 0; line-height: 1.6;
+  }
+  .wrap { max-width: 920px; margin: 0 auto; padding: 0 22px; }
+
+  /* Hero */
+  header { padding: 70px 0 30px; border-bottom: 1px solid var(--line); }
+  h1 { color: var(--blue); margin: 0 0 6px; font-size: 40px; letter-spacing: -0.5px; }
+  .tag { color: var(--muted); font-size: 18px; margin-bottom: 18px; }
+  .intro { font-size: 17px; max-width: 680px; }
+  .links { margin-top: 22px; display: flex; flex-wrap: wrap; gap: 10px; }
+  .links a {
+    text-decoration: none; font-weight: 600; font-size: 14px;
+    color: var(--blue); border: 1px solid var(--line);
+    padding: 7px 14px; border-radius: 999px; transition: .15s;
+  }
+  .links a:hover { border-color: var(--blue); background: var(--blue); color: #fff; }
+
+  /* Category */
+  .cat { margin: 48px 0 0; }
+  .cat-head { display: flex; align-items: center; gap: 10px; }
+  .cat-head h2 { color: var(--ink); font-size: 24px; margin: 0; }
+  .cat-head .count {
+    font-size: 13px; color: var(--muted); background: var(--card);
+    border: 1px solid var(--line); padding: 2px 10px; border-radius: 999px;
+  }
+  .cat-sub { color: var(--muted); font-size: 15px; margin: 4px 0 18px; }
+
+  /* Cards */
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 16px; }
+  .card {
+    border: 1px solid var(--line); border-left: 4px solid var(--red);
+    border-radius: 10px; background: var(--card); padding: 18px 20px;
+    display: flex; flex-direction: column; transition: .15s;
+  }
+  .card:hover { box-shadow: 0 6px 22px rgba(31,78,121,.10); transform: translateY(-2px); }
+  .card h3 { margin: 0 0 8px; color: var(--blue); font-size: 18px; }
+  .card p { margin: 0 0 12px; font-size: 14.5px; color: #333; flex: 1; }
+  .stack { font-size: 12.5px; color: var(--muted); margin-bottom: 14px !important; }
+  .card a {
+    align-self: flex-start; text-decoration: none; font-weight: 600;
+    font-size: 13.5px; color: var(--red);
+  }
+  .card a:hover { text-decoration: underline; }
+
+  .soon {
+    border: 1px dashed var(--line); border-radius: 10px; background: transparent;
+    padding: 22px; color: var(--muted); font-size: 14.5px; text-align: center;
+  }
+
+  footer { margin: 64px 0 50px; padding-top: 24px; border-top: 1px solid var(--line); color: var(--muted); font-size: 14px; }
+  @media (max-width: 560px) { h1 { font-size: 32px; } header { padding-top: 48px; } }
 </style>
 </head>
 <body>
-  <h1>Muhammad Tahir Riaz</h1>
-  <div class="tag">Data Analytics & Automation Consultant • AI / ML / Agentic Systems • 17+ yrs Telecom (RAN, Core, 5G)</div>
+<div class="wrap">
 
-  <p>Based in Muscat, Oman. Building AI systems that bring telecom domain depth into production ML — RAG, agentic workflows, MLOps.</p>
+  <header>
+    <h1>Muhammad Tahir Riaz</h1>
+    <div class="tag">AI / ML &amp; Agentic Systems &middot; 17+ yrs Telecom (RAN, Core, 5G)</div>
+    <p class="intro">Based in Muscat, Oman. I build AI systems that bring telecom domain depth into production — retrieval-augmented generation, agentic automation, and end-to-end machine learning &amp; analytics.</p>
+    <nav class="links">
+      <a href="https://github.com/triaz-malik">GitHub</a>
+      <a href="https://www.linkedin.com/in/your-linkedin-handle">LinkedIn</a>
+      <a href="https://trmtelcocloudai.com">trmtelcocloudai.com</a>
+    </nav>
+  </header>
 
-  <h2>Featured Projects</h2>
+  <!-- ───────────── Agentic AI & Automation ───────────── -->
+  <section class="cat">
+    <div class="cat-head">
+      <h2>🤖 Agentic AI &amp; Automation</h2>
+      <span class="count">2 projects</span>
+    </div>
+    <p class="cat-sub">RAG systems, multi-agent workflows, and autonomous automation pipelines.</p>
+    <div class="grid">
 
-  <div class="project">
-    <h3>Telecom Assistant — RAG Agent</h3>
-    <p>Production RAG system over 3GPP specs and Huawei HedEx manuals. Qwen2.5:32B via Ollama, ChromaDB, BAAI/bge-large-en-v1.5 embeddings, CrossEncoder reranker, FastAPI. Runs locally on RTX 5080.</p>
-    <p class="stack">Stack: Python · FastAPI · ChromaDB · Ollama · LangChain</p>
-    <a href="https://github.com/triaz-malik/telecom-rag-assistant">View on GitHub →</a>
-  </div>
+      <div class="card">
+        <h3>Telecom Assistant — RAG Agent</h3>
+        <p>Production RAG over 3GPP specs and Huawei HedEx manuals. Qwen2.5 via Ollama, ChromaDB, BAAI/bge embeddings, cross-encoder reranker, FastAPI. Runs locally on RTX 5080.</p>
+        <p class="stack">Python · FastAPI · ChromaDB · Ollama · LangChain</p>
+        <a href="https://github.com/triaz-malik/telecom-rag-assistant">View on GitHub →</a>
+      </div>
 
-  <div class="project">
-    <h3>Agentic Job Tracker</h3>
-    <p>n8n workflow that auto-discovers GCC AI/ML roles via SerpAPI, scores them against my CV using Claude Haiku, produces a skills-gap report weekly.</p>
-    <p class="stack">Stack: n8n · Claude Haiku · SerpAPI · Excel</p>
-    <a href="https://github.com/triaz-malik/agentic-job-tracker">View on GitHub →</a>
-  </div>
+      <div class="card">
+        <h3>Agentic Job Tracker</h3>
+        <p>n8n workflow that auto-discovers GCC AI/ML roles via SerpAPI, scores them against my CV using Claude Haiku, and produces a weekly skills-gap report.</p>
+        <p class="stack">n8n · Claude Haiku · SerpAPI · Excel</p>
+        <a href="https://github.com/triaz-malik/agentic-job-tracker">View on GitHub →</a>
+      </div>
 
-  <div class="project">
-    <h3>House Price Prediction — End-to-End ML</h3>
-    <p>Regression pipeline with CatBoost (R² 0.92), SHAP explainability, Streamlit demo. Demonstrates feature engineering, model comparison, and interpretability.</p>
-    <p class="stack">Stack: Python · CatBoost · SHAP · Streamlit · scikit-learn</p>
-    <a href="https://github.com/triaz-malik/house-price-prediction">View on GitHub →</a>
-  </div>
+    </div>
+  </section>
 
-  <h2>Connect</h2>
-  <p>
-    <a href="https://github.com/triaz-malik">GitHub</a> ·
-    <a href="https://www.linkedin.com/in/your-linkedin-handle">LinkedIn</a> ·
-    <a href="https://trmtelcocloudai.com">trmtelcocloudai.com</a>
-  </p>
+  <!-- ───────────── Machine Learning ───────────── -->
+  <section class="cat">
+    <div class="cat-head">
+      <h2>🧠 Machine Learning</h2>
+      <span class="count">1 project</span>
+    </div>
+    <p class="cat-sub">Supervised &amp; unsupervised modeling, feature engineering, and model interpretability.</p>
+    <div class="grid">
+
+      <div class="card">
+        <h3>House Price Prediction — End-to-End ML</h3>
+        <p>Regression pipeline with CatBoost (R² 0.92), SHAP explainability, and a Streamlit demo. Covers feature engineering, model comparison, and interpretability.</p>
+        <p class="stack">Python · CatBoost · SHAP · Streamlit · scikit-learn</p>
+        <a href="https://github.com/triaz-malik/house-price-prediction">View on GitHub →</a>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ───────────── Data Science & Analytics ───────────── -->
+  <section class="cat">
+    <div class="cat-head">
+      <h2>📊 Data Science &amp; Analytics</h2>
+      <span class="count">coming soon</span>
+    </div>
+    <p class="cat-sub">Exploratory analysis, dashboards, and data-driven insight for telecom &amp; business.</p>
+    <div class="grid">
+      <div class="soon">Projects coming soon — analytics dashboards and data-science case studies.</div>
+    </div>
+  </section>
+
+  <footer>
+    © 2026 Muhammad Tahir Riaz · Built with ❤️ and deployed on GitHub Pages
+  </footer>
+
+</div>
 </body>
 </html>
